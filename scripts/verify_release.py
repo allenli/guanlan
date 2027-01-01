@@ -75,11 +75,11 @@ def main() -> int:
     if len(sys.argv) == 2:
         zip_path = os.path.abspath(sys.argv[1])
     else:
-        zip_path = os.path.join(ROOT, "dist", f"观澜-{version}-macOS-{arch}.zip")
+        zip_path = os.path.join(ROOT, "dist", f"Guanlan-{version}-macOS-{arch}.zip")
     if not os.path.isfile(zip_path):
         fail(f"未找到发布 zip：{zip_path}（请先运行 ./scripts/package_app.sh release）")
     basename = os.path.basename(zip_path)
-    if not basename.startswith(f"观澜-{version}-macOS-"):
+    if not basename.startswith(f"Guanlan-{version}-macOS-"):
         fail(f"zip 名称 {basename} 与当前版本 {version} 不一致")
 
     # SHA-256

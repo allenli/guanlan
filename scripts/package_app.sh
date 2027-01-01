@@ -16,7 +16,7 @@ fi
 
 VERSION="$(plutil -extract CFBundleShortVersionString raw "$INFO")"
 ARCH="$(uname -m)"
-ZIP="dist/观澜-${VERSION}-macOS-${ARCH}.zip"
+ZIP="dist/Guanlan-${VERSION}-macOS-${ARCH}.zip"
 SHA="${ZIP}.sha256"
 
 PYTHON_BIN="$(command -v python3 || true)"
