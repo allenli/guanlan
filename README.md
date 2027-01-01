@@ -192,21 +192,21 @@ cnBeta 采用「www 直连 → 无 www 备用域名 → 官方 RSS → MSN 频�
 
 ### 从 Release 下载与安装
 
-首个公开版本为 **v1.17.0**（macOS 14+，当前发布包为 Apple Silicon/arm64）。发布后可在 [GitHub Releases](https://github.com/allenli/guanlan/releases) 下载，发布说明见 [v1.17.0 Release Notes](docs/releases/v1.17.0.md)。仓库提供：
+首个公开版本为 **v1.17.0**（macOS 14+，当前发布包为 Apple Silicon/arm64）。发布后可在 [GitHub Releases](https://github.com/allenli/guanlan/releases) 下载，发布说明见 [v1.17.0 Release Notes](docs/releases/v1.17.0.md)。GitHub Release 资产使用 ASCII 文件名（避免中文文件名在不同平台被改写）：
 
-- `观澜-1.17.0-macOS-arm64.zip`
-- 同名 `.sha256` 校验和
+- `Guanlan-1.17.0-macOS-arm64.zip`
+- `Guanlan-1.17.0-macOS-arm64.zip.sha256`
 
 ```bash
 # 1. 核对校验和（在 zip 所在目录）
-shasum -a 256 -c 观澜-1.17.0-macOS-arm64.zip.sha256
+shasum -a 256 -c Guanlan-1.17.0-macOS-arm64.zip.sha256
 
 # 2. 解压并运行
-unzip 观澜-1.17.0-macOS-arm64.zip
+unzip Guanlan-1.17.0-macOS-arm64.zip
 open "观澜.app"
 ```
 
-下载后也可运行 `./scripts/verify_release.sh dist/观澜-1.17.0-macOS-arm64.zip` 复核版本、SHA-256、zip 条目与解析后的签名（需要本机源码仓库与 Xcode 命令行工具）。
+下载后也可运行 `./scripts/verify_release.sh dist/Guanlan-1.17.0-macOS-arm64.zip` 复核版本、SHA-256、zip 条目与解析后的签名（需要本机源码仓库与 Xcode 命令行工具）。
 
 当前发布包使用 **ad-hoc 签名，未经 Apple Developer ID 签名与公证**。首次打开若被 Gatekeeper 阻止，请在确认下载来源与 SHA-256 后，在 Finder 中右键选择“打开”，或执行：
 
