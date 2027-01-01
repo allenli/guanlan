@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>WSJ 测试世界新闻（合成夹具）</title>
+  <link>https://example.com/wsj/</link>
+  <description>Synthetic WSJ-style feed fixture; no real WSJ content.</description>
+  <language>en</language>
+  <item>
+    <title>Synthetic World Report 1: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-1</link>
+    <description>Synthetic summary for feed parser testing, item 1.</description>
+    <author>Synthetic Author 1</author>
+    <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-1.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-1</guid>
+  </item>
+  <item>
+    <title>Synthetic World Report 2: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-2</link>
+    <description>Synthetic summary for feed parser testing, item 2.</description>
+    <author>Synthetic Author 2</author>
+    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-2.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-2</guid>
+  </item>
+  <item>
+    <title>Synthetic World Report 3: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-3</link>
+    <description>Synthetic summary for feed parser testing, item 3.</description>
+    <author>Synthetic Author 3</author>
+    <pubDate>Thu, 26 Nov 2026 07:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-3.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-3</guid>
+  </item>
+  <item>
+    <title>Synthetic World Report 4: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-4</link>
+    <description>Synthetic summary for feed parser testing, item 4.</description>
+    <author>Synthetic Author 4</author>
+    <pubDate>Thu, 26 Nov 2026 06:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-4.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-4</guid>
+  </item>
+  <item>
+    <title>Synthetic World Report 5: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-5</link>
+    <description>Synthetic summary for feed parser testing, item 5.</description>
+    <author>Synthetic Author 5</author>
+    <pubDate>Thu, 26 Nov 2026 05:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-5.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-5</guid>
+  </item>
+  <item>
+    <title>Synthetic World Report 6: Parser Fixture</title>
+    <link>https://example.com/wsj/world/synthetic-report-6</link>
+    <description>Synthetic summary for feed parser testing, item 6.</description>
+    <author>Synthetic Author 6</author>
+    <pubDate>Thu, 26 Nov 2026 04:00:00 +0800</pubDate>
+    <enclosure url="https://example.com/wsj/images/cover-6.jpg" type="image/jpeg" length="1024"/>
+    <guid>https://example.com/wsj/world/synthetic-report-6</guid>
+  </item>
+</channel></rss>

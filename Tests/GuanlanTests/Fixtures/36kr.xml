@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>36氪测试源（合成夹具）</title>
+  <link>https://example.com/36kr/</link>
+  <description>合成测试数据，不含真实新闻内容</description>
+  <item>
+    <title>合成创投快讯 01：测试融资事件</title>
+    <link>https://example.com/36kr/news/9001</link>
+    <description><![CDATA[<p>合成测试正文第 01 条，用于验证 contentHTML、摘要与日期解析。内容完全虚构。</p>]]></description>
+    <pubDate>2026-11-26 10:00:00 +0800</pubDate>
+    <guid>https://example.com/36kr/news/9001</guid>
+  </item>
+  <item>
+    <title>合成创投快讯 02：测试融资事件</title>
+    <link>https://example.com/36kr/news/9002</link>
+    <description><![CDATA[<p>合成测试正文第 02 条，用于验证 contentHTML、摘要与日期解析。内容完全虚构。</p>]]></description>
+    <pubDate>2026-11-26 09:43:00 +0800</pubDate>
+    <guid>https://example.com/36kr/news/9002</guid>
+  </item>
+  <item>
+    <title>合成创投快讯 03：测试融资事件</title>
+    <link>https://example.com/36kr/news/9003</link>
+    <description><![CDATA[<p>合成测试正文第 03 条，用于验证 contentHTML、摘要与日期解析。内容完全虚构。</p>]]></description>
+    <pubDate>2026-11-26 09:26:00 +0800</pubDate>
+    <guid>https://example.com/36kr/news/9003</guid>
+  </item>
+  <item>
+    <title>合成创投快讯 04：测试融资事件</title>
+    <link>https://example.com/36kr/news/9004</link>
+    <description><![CDATA[<p>合成测试正文第 04 条，用于验证 contentHTML、摘要与日期解析。内容完全虚构。</p>]]></description>
+    <pubDate>2026-11-26 09:09:00 +0800</pubDate>
+    <guid>https://example.com/36kr/news/9004</guid>
+  </item>
+  <item>
+    <title>合成创投快讯 05：测试融资事件</title>
+    <link>https://example.com/36kr/news/9005</link>
+    <description><![CDATA[<p>合成测试正文第 05 条，用于验证 contentHTML、摘要与日期解析。内容完全虚构。</p>]]></description>
+    <pubDate>2026-11-26 08:52:00 +0800</pubDate>
+    <guid>https://example.com/36kr/news/9005</guid>
+  </item>
+</channel></rss>

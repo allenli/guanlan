@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>少数派测试源（合成夹具）</title>
+  <link>https://example.com/sspai/</link>
+  <description>合成测试数据，不含真实新闻内容</description>
+  <item>
+    <title>合成效率工具文章 01：测试订阅解析</title>
+    <link>https://example.com/sspai/post-1</link>
+    <description><![CDATA[<p>合成摘要：用于测试 Atom/RSS 字段与日期解析，第 01 条。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
+    <guid>https://example.com/sspai/post-1</guid>
+  </item>
+  <item>
+    <title>合成效率工具文章 02：测试订阅解析</title>
+    <link>https://example.com/sspai/post-2</link>
+    <description><![CDATA[<p>合成摘要：用于测试 Atom/RSS 字段与日期解析，第 02 条。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
+    <guid>https://example.com/sspai/post-2</guid>
+  </item>
+  <item>
+    <title>合成效率工具文章 03：测试订阅解析</title>
+    <link>https://example.com/sspai/post-3</link>
+    <description><![CDATA[<p>合成摘要：用于测试 Atom/RSS 字段与日期解析，第 03 条。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 07:00:00 +0800</pubDate>
+    <guid>https://example.com/sspai/post-3</guid>
+  </item>
+</channel></rss>

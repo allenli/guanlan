@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全漏洞
+    url: https://github.com/allenli/guanlan/security/advisories/new
+    about: 请勿在公开 Issue 中披露漏洞细节、利用代码或真实凭据；详见 SECURITY.md
+  - name: 阅读贡献指南
+    url: https://github.com/allenli/guanlan/blob/main/CONTRIBUTING.md
+    about: 提交 PR 前请先阅读开发流程、测试夹具与隐私要求

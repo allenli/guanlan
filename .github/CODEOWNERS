@@ -1,0 +1,8 @@
+# 默认维护者；安全/发布相关内容需维护者审核
+* @allenli
+
+/.github/ @allenli
+/SECURITY.md @allenli
+/PRIVACY.md @allenli
+/scripts/ @allenli
+/Support/Info.plist @allenli

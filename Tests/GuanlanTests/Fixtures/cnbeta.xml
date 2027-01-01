@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>cnBeta 测试订阅源（合成夹具）</title>
+  <link>https://example.com/cnbeta/</link>
+  <description>合成测试数据，不含真实新闻内容</description>
+  <language>zh-cn</language>
+  <item>
+    <title>合成科技快讯 01：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900001.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 01 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 10:00:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900001.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 02：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900002.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 02 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:49:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900002.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 03：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900003.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 03 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:38:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900003.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 04：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900004.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 04 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:27:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900004.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 05：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900005.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 05 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:16:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900005.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 06：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900006.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 06 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 09:05:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900006.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 07：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900007.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 07 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:54:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900007.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 08：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900008.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 08 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:43:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900008.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 09：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900009.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 09 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:32:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900009.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 10：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900010.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 10 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:21:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900010.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 11：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900011.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 11 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 08:10:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900011.htm</guid>
+  </item>
+  <item>
+    <title>合成科技快讯 12：测试芯片架构更新</title>
+    <link>https://example.com/cnbeta/articles/tech/900012.htm</link>
+    <description><![CDATA[<p>这是用于测试 RSS 解析、摘要清洗与图片提取的合成科技快讯正文第 12 条。</p><p>所有标题、人物、公司与事件均为虚构，仅用于自动化测试。</p>]]></description>
+    <pubDate>Thu, 26 Nov 2026 07:59:00 +0800</pubDate>
+    <guid>https://example.com/cnbeta/articles/tech/900012.htm</guid>
+  </item>
+</channel></rss>
